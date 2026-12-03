@@ -1,0 +1,27 @@
+CERTIFORM ETKINLIK KONTROL PANELI  (dosyaya cift tikla)
+=====================================================
+SABAH
+  1-KONTROL.cmd           "HER SEY HAZIR" yazmali.
+
+ETKINLIK SONUNDA
+  2-QR-BASLAT.cmd         QR'yi projeksiyona acar + sozlu kodu gosterir (F11 = tam ekran).
+  3-CANLI-SAYAC.cmd       Kac kisi doldurdu, kac mail gitti (canli).
+
+SURE / FORM
+  4-SUREYI-UZAT.cmd       "Kac dakika?" sorar, formun kapanisini uzatir (~5 sn'de gecerli).
+  5-FORMU-KAPAT.cmd       Formu hemen kapatir.
+  6-NORMALE-DON.cmd       Tum acil ayarlari ve uzatmalari sifirlar.
+  7-DURUM-GOSTER.cmd      Su an hangi acil ayar acik + sayilar.
+
+ACIL DURUM (sadece sorun olursa)
+  ACIL-QR-SIZ-AC.cmd        Projeksiyon/QR calismiyor -> linki paylas.
+  ACIL-KODU-KAPAT.cmd       Herkes sozlu kodu yanlis giriyor.
+  ACIL-TURNSTILE-KAPAT.cmd  Herkes "Guvenlik dogrulamasi basarisiz" aliyor.
+  MAIL-TEKRAR-GONDER.cmd    Gitmeyen mailleri tekrar gonderir.
+
+ETKINLIKTEN SONRA
+  6-NORMALE-DON.cmd       Acil ayarlari kapat.
+  EXCEL-LISTE-AL.cmd      Katilimci + uye listesini out klasorune Excel (CSV) olarak verir.
+
+Isim duzeltme, elle sertifika, sertifika iptali gibi isler icin:
+  docs\RUNBOOK.md  (ya da Claude'a yaz)

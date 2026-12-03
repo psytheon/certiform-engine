@@ -1,0 +1,166 @@
+{
+  "id": "default",
+  "background": null,
+  "page": {
+    "width": 900,
+    "height": 600
+  },
+  "fonts": {
+    "serifRegular": "_fonts/Spectral-Regular.ttf",
+    "serifBold": "_fonts/Spectral-Bold.ttf",
+    "sansRegular": "_fonts/Lato-Regular.ttf",
+    "sansBold": "_fonts/Lato-Bold.ttf"
+  },
+  "decorate": "classic",
+  "staticTexts": [
+    {
+      "kind": "text",
+      "x": 0.15,
+      "y": 0.152,
+      "w": 0.7,
+      "h": 0.042,
+      "font": "sansBold",
+      "size": 22,
+      "minSize": 15,
+      "color": "#0B1F4B",
+      "align": "center",
+      "maxLines": 1,
+      "letterSpacing": 2.2,
+      "text": "Örnek Topluluk"
+    },
+    {
+      "kind": "text",
+      "x": 0.12,
+      "y": 0.208,
+      "w": 0.76,
+      "h": 0.105,
+      "font": "serifBold",
+      "size": 66,
+      "minSize": 36,
+      "color": "#0B1F4B",
+      "align": "center",
+      "maxLines": 1,
+      "text": "Katılım Sertifikası"
+    },
+    {
+      "kind": "text",
+      "x": 0.12,
+      "y": 0.618,
+      "w": 0.76,
+      "h": 0.042,
+      "font": "sansRegular",
+      "size": 21,
+      "minSize": 14,
+      "color": "#0B1F4B",
+      "align": "center",
+      "maxLines": 1,
+      "text": "etkinliğine katılımından dolayı bu belge ile teşekkür ederiz."
+    },
+    {
+      "kind": "text",
+      "x": 0.18,
+      "y": 0.846,
+      "w": 0.24,
+      "h": 0.036,
+      "font": "sansRegular",
+      "size": 18,
+      "minSize": 13,
+      "color": "#0B1F4B",
+      "align": "center",
+      "maxLines": 1,
+      "text": "Topluluk Başkanı"
+    },
+    {
+      "kind": "text",
+      "x": 0.58,
+      "y": 0.846,
+      "w": 0.24,
+      "h": 0.036,
+      "font": "sansRegular",
+      "size": 18,
+      "minSize": 13,
+      "color": "#0B1F4B",
+      "align": "center",
+      "maxLines": 1,
+      "text": "Konuşmacı"
+    },
+    {
+      "kind": "text",
+      "x": 0.35,
+      "y": 0.905,
+      "w": 0.3,
+      "h": 0.03,
+      "font": "sansBold",
+      "size": 14,
+      "minSize": 10,
+      "color": "#0B1F4B",
+      "align": "center",
+      "maxLines": 1,
+      "letterSpacing": 4.5,
+      "text": "CERTIFORM"
+    }
+  ],
+  "fields": {
+    "fullName": {
+      "kind": "text",
+      "x": 0.1,
+      "y": 0.382,
+      "w": 0.8,
+      "h": 0.108,
+      "font": "serifBold",
+      "size": 60,
+      "minSize": 26,
+      "color": "#0B1F4B",
+      "align": "center",
+      "maxLines": 2
+    },
+    "eventTitle": {
+      "kind": "text",
+      "x": 0.12,
+      "y": 0.51,
+      "w": 0.76,
+      "h": 0.095,
+      "font": "serifRegular",
+      "size": 31,
+      "minSize": 17,
+      "color": "#0B1F4B",
+      "align": "center",
+      "maxLines": 2
+    },
+    "dateLine": {
+      "kind": "text",
+      "x": 0.15,
+      "y": 0.672,
+      "w": 0.7,
+      "h": 0.038,
+      "font": "sansRegular",
+      "size": 19,
+      "minSize": 13,
+      "color": "#E8692E",
+      "align": "center",
+      "maxLines": 1
+    },
+    "verifyQr": {
+      "kind": "qr",
+      "x": 0.855,
+      "y": 0.772,
+      "size": 0.11,
+      "color": "#0B1F4B"
+    },
+    "verifyCode": {
+      "kind": "text",
+      "x": 0.822,
+      "y": 0.888,
+      "w": 0.14,
+      "h": 0.028,
+      "font": "sansRegular",
+      "size": 13,
+      "minSize": 9,
+      "color": "#0B1F4B",
+      "align": "center",
+      "maxLines": 1,
+      "letterSpacing": 0.8
+    },
+    "speaker": {"kind": "text", "x": 0.56, "y": 0.775, "w": 0.28, "h": 0.05, "font": "serifBold", "size": 24, "minSize": 14, "color": "#0B1F4B", "align": "center", "maxLines": 1}
+  }
+}

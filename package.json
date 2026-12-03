@@ -1,0 +1,49 @@
+{
+  "name": "certiform",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint",
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit",
+    "ops:check": "tsx ops/check.ts",
+    "ops:present": "tsx ops/present.ts",
+    "ops:link": "tsx ops/link.ts",
+    "ops:demo-clean": "tsx ops/demo-clean.ts",
+    "ops:status": "tsx ops/status.ts",
+    "ops:export": "tsx ops/export.ts",
+    "ops:resend": "tsx ops/resend.ts",
+    "ops:issue": "tsx ops/issue.ts",
+    "ops:fix-name": "tsx ops/fix-name.ts",
+    "ops:revoke": "tsx ops/revoke.ts",
+    "ops:override": "tsx ops/override.ts"
+  },
+  "dependencies": {
+    "@pdf-lib/fontkit": "^1.1.1",
+    "@supabase/supabase-js": "^2.120.0",
+    "next": "16.4.6",
+    "nodemailer": "^10.6.2",
+    "pdf-lib": "^1.17.1",
+    "qrcode": "^1.5.4",
+    "react": "19.3.0",
+    "react-dom": "19.3.0",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@tailwindcss/turbopack": "4.3.3",
+    "@types/node": "^24.19.4",
+    "@types/nodemailer": "^8.0.2",
+    "@types/qrcode": "^1.5.6",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "eslint": "^9",
+    "eslint-config-next": "16.4.6",
+    "tailwindcss": "4.3.3",
+    "tsx": "^4.23.15",
+    "typescript": "^5",
+    "vitest": "^5.1.2"
+  }
+}
